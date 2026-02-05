@@ -1,0 +1,14 @@
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.AssemblyInfoInputs.cache
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.AssemblyInfo.cs
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.csproj.CoreCompileInputs.cache
+C:\Users\joao victor\OneDrive\Documents\exmploc#\bin\Debug\net10.0\exmploc#.exe
+C:\Users\joao victor\OneDrive\Documents\exmploc#\bin\Debug\net10.0\exmploc#.deps.json
+C:\Users\joao victor\OneDrive\Documents\exmploc#\bin\Debug\net10.0\exmploc#.runtimeconfig.json
+C:\Users\joao victor\OneDrive\Documents\exmploc#\bin\Debug\net10.0\exmploc#.dll
+C:\Users\joao victor\OneDrive\Documents\exmploc#\bin\Debug\net10.0\exmploc#.pdb
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.dll
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\refint\exmploc#.dll
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.pdb
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\exmploc#.genruntimeconfig.cache
+C:\Users\joao victor\OneDrive\Documents\exmploc#\obj\Debug\net10.0\ref\exmploc#.dll
